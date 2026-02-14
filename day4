@@ -1,0 +1,47 @@
+1. Write a program to print odd numbers between 21 to 40 using while loop and jumping statement
+
+package Newproject;
+
+public class Day4assignment {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		int i = 21;
+
+        while (i <= 40) {
+            
+            if (i % 2 == 0) {  // if number is even
+                i++;
+                continue;     // jumping statement
+            }
+
+            System.out.println(i); // print odd number
+            i++;
+        }
+
+	}
+
+}
+
+
+2. 2. Write a method which should join the given string and number:
+      For eg:   input : Hi, 5    Output: Hi5
+
+package Newproject;
+
+public class Stringnumassignment {
+	
+	public static String Add(String a, int b) {
+		String combine = a+b;
+		return combine;
+	}
+
+	public static void main(String[] args) {
+		
+		System.out.println(Add("Hi", 5));
+		// TODO Auto-generated method stub
+
+	}
+
+}
